@@ -1,6 +1,10 @@
 # Adaptive Peak Engine
 
-A pharmacokinetic calibration tool that learns when a medication peaks in your system — based on how you actually feel, not just what the label says.
+A pharmacokinetic calibration engine that learns when a medication peaks in an individual user based on subjective log data rather than relying solely on population averages.
+
+The system combines weighted user input with pharmacokinetic priors to produce a stable, data-driven estimate of peak timing. It uses bucketing, decay weighting, and constrained optimization to balance real-world observations with known biological limits.
+
+Built to explore adaptive modeling, signal extraction from noisy human data, and time-based system behavior.
 
 ---
 
